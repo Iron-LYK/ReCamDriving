@@ -158,13 +158,10 @@ terms and third-party attributions.
 If you find our work helpful, please consider citing:
 
 ```bibtex
-@misc{li2025recamdrivinglidarfreecameracontrollednovel,
-      title={ReCamDriving: LiDAR-Free Camera-Controlled Video Synthesis for Novel Trajectories},
-      author={Yaokun Li and Shuaixian Wang and Mantang Guo and Jiehui Huang and Taojun Ding and Mu Hu and Kaixuan Wang and Shaojie Shen and Guang Tan},
-      year={2025},
-      eprint={2512.03621},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2512.03621},
+@article{li2025recamdriving,
+  title={ReCamDriving: LiDAR-Free Camera-Controlled Novel Trajectory Video Generation},
+  author={Li, Yaokun and Wang, Shuaixian and Guo, Mantang and Huang, Jiehui and Ding, Taojun and Hu, Mu and Wang, Kaixuan and Shen, Shaojie and Tan, Guang},
+  journal={arXiv preprint arXiv:2512.03621},
+  year={2025}
 }
 ```
