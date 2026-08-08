@@ -1,0 +1,7 @@
+"""Run ReCamDriving inference from a source checkout."""
+
+from recamdriving.inference import main
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

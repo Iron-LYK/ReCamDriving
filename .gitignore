@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+build/
+dist/
+
+# Environments and editors
+.venv/
+.idea/
+.vscode/
+.DS_Store
+
+# Model artifacts
+checkpoints/
+*.ckpt
+*.pth
+*.pt
+*.safetensors
+
+# Generated videos and local demo assets
+outputs/
+*.mp4
+*.mov
+*.avi
+
+# Small inference examples are release assets.
+!examples/**/*.mp4
+
+# GaussianSTORM working data
+integrations/gaussianstorm/work_dirs/

@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=78", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recamdriving"
+version = "0.1.0"
+description = "Camera-controlled driving video synthesis with 3DGS rendering guidance"
+readme = "README.md"
+requires-python = ">=3.10,<3.11"
+license = "MIT AND Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = [
+  "einops==0.8.1",
+  "huggingface-hub==0.33.5",
+  "imageio==2.37.0",
+  "imageio-ffmpeg==0.6.0",
+  "numpy==2.2.6",
+  "pillow==11.3.0",
+  "torch==2.7.1",
+  "torchvision==0.22.1",
+  "tqdm==4.67.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.3,<9",
+  "ruff>=0.11,<1",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+extend-exclude = [
+  "build",
+  "src/recamdriving.egg-info",
+  "src/recamdriving/models/wan_video_vae.py",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

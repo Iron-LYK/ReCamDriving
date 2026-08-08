@@ -1,0 +1,18 @@
+{
+  "format_version": 1,
+  "lateral_offset_m": 3.0,
+  "coordinate_convention": {
+    "frame": "source_camera_local",
+    "axis": "x",
+    "positive_direction": "right",
+    "negative_direction": "left",
+    "unit": "meter"
+  },
+  "output": {
+    "start_frame": 0,
+    "frame_count": 121
+  },
+  "assembled_frames": {
+    "path": "frames"
+  }
+}
