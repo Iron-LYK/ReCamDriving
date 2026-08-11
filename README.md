@@ -60,7 +60,7 @@ Run the commands below from the repository root.
 ## Model Preparation
 
 Download the
-[ReCamDriving checkpoint](https://huggingface.co/Iron-lyk/ReCamDriving/resolve/main/ReCamDriving.ckpt)
+[ReCamDriving checkpoint](https://huggingface.co/Iron-lyk/ReCamDriving/tree/main)
 and place it at:
 
 ```text
